@@ -40,7 +40,7 @@ The dashboards of the four workbooks are in [`screenshots/`](screenshots).
 
 ## About me
 
-Théo Cavalière: 5 years as an M&A analyst at Oaklins, 50+ business plans, Certified Salesforce Administrator. My other models and agents: [agents-ia-finance](https://github.com/theocavaliere-cpu/agents-ia-finance).
+Théo Cavalière: 5 years as an M&A analyst at Oaklins, 50+ business plans. My other models and agents: [agents-ia-finance](https://github.com/theocavaliere-cpu/agents-ia-finance).
 
 ## License
 
